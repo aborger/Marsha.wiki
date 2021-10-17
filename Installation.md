@@ -148,6 +148,16 @@ For example,
 192.168.155.22     satlab-iMac
 ```
 
+After adding these if you wish to launch a none from another machine you will come across an error that says it is not in your known_hosts file.
+Do not follow the command it gives. Instead enter this command:
+```
+ssh -oHostKeyAlgorithms='ssh-rsa' <USER>@<HOST>
+```
+Ex:
+```
+ssh -oHostKeyAlgorithms='ssh-rsa' pi@raspberrypi
+```
+
 
 
 
