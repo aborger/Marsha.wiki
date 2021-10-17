@@ -134,6 +134,22 @@ source ~/.bashrc
 ```
 Every new terminal will now automatically source your workspace.
 
+## Add hosts
+Note: This will be moved to it's own page later including all information for networking setup
+
+### Edit ```~/etc/hosts```
+The first two lines show local host and your hostname. Add the hostnames of all devices in your network after the first two lines.
+Use the following format:
+```
+<IP ADDRESS>    <HOST NAME>
+```
+For example,
+```
+192.168.155.22     satlab-iMac
+```
+
+
+
 
 
 
