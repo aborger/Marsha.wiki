@@ -104,7 +104,33 @@ source /opt/ros/melodic/setup.bash
 catkin_make
 ```
 
-Your workspace is now ready for development!
+## Automatically Source Workspace
+
+Edit ~/.bashrc with your choice of editor:
+
+Ex:```nano ~/.bashrc```
+
+At the end of the file add the following lines:
+```
+source ~/catkin_ws/devel/setup.bash
+```
+
+Also add the URI of the Master Device
+```
+ROS_MASTER_URI=<MASTER_URI>
+```
+
+Ex:```ROS_MASTER_URI=http://jet:11311```
+
+Finally, add the hostname of the current device
+```
+ROS_HOSTNAME=<CURRENT DEVICE HOSTNAME>
+```
+
+Ex: ```ROS_HOSTNAME=satlab-iMac```
+
+
+
 
 
 
