@@ -126,8 +126,15 @@ Finally, add the hostname of the current device
 ```
 ROS_HOSTNAME=<CURRENT DEVICE HOSTNAME>
 ```
-
 Ex: ```ROS_HOSTNAME=satlab-iMac```
+
+Now exit the file (ctrl^x for nano), and source the bashrc file.
+```
+source ~/.bashrc
+```
+Every new terminal will now automatically source your workspace.
+
+
 
 
 
