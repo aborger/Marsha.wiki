@@ -102,6 +102,7 @@ catkin config --extend /opt/ros/melodic --cmake-args -DCMAKE_BUILD_TYPE=Release
 source /opt/ros/melodic/setup.bash
 
 catkin_make
+```
 
 Your workspace is now ready for development!
 
