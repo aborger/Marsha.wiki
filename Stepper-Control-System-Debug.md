@@ -1,4 +1,5 @@
 ## Rules
+* **Turn the power off before the robot hits anything or unplugs itself!**
 * Turn the power off before unplugging or plugging wires in, especially between motors and motor controllers as this could break the controller.
 
 ## Debug Hints
