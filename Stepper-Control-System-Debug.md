@@ -14,7 +14,7 @@ When plugging a stepper in there are 4 wires. Should everyone follow standard pr
 ### Voltage
 Steppers do not require an exact voltage, the process of choosing a voltage can be more of an estimation. Higher voltages will increase the motors maximum speed. You can safely ignore the voltage rating listed for the stepper as the purpose of the stepper driver is to lower the voltage as the current in the motor reaches its limit. It is therefore important to adjust the current potentiometer on the driver, but this does not need to be super exact either, just start low and turn it up, there will be a sweet spot where the motor sounds healthy. Note the voltage is limited by the stepper driver voltage rating (8v - 35v for Big Easy Motor Controller). 
 
-Note: The diablo motor controller is not a stepper driver, its not really meant to drive steppers but that is what we are using it for so it does not have this ability. When plugged into the Nema 23 stepper it has shown to only work at 12v.
+Note: The diablo motor controller is not a stepper driver, its not really meant to drive steppers, but that is what we are using it for so it does not have this ability. When plugged into the Nema 23 stepper it has shown to only work at 12v.
 
 ### Heat
 The steppers and controllers will get hot. They are designed with this in mind. A stepper that is too hot will not ruin it, unless it gets so hot it melts the outer casing which is very unlikely as that would need to be ~ 100 degrees Celsius.
