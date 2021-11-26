@@ -18,3 +18,6 @@ Note: The diablo motor controller is not a stepper driver, its not really meant 
 
 ### Heat
 The steppers and controllers will get hot. They are designed with this in mind. A stepper that is too hot will not ruin it, unless it gets so hot it melts the outer casing which is very unlikely as that would need to be ~ 100 degrees Celsius.
+
+### Torque
+Keep in mind the torque curve of a stepper. [Here is the Nema 23 Curve.](https://www.omc-stepperonline.com/download/23HS22-2804S-HG50_Torque_Curve.pdf) Slower speeds provide more torque, so if it is struggling to lift use a slower speed. If you are working on the steppers at a low level, the speed is adjusted by adjusting the step delay (higher delays result in slower speeds).
