@@ -22,3 +22,12 @@ The steppers and controllers will get hot. They are designed with this in mind. 
 
 ### Torque
 Keep in mind the torque curve of a stepper. [Here is the Nema 23 Curve.](https://www.omc-stepperonline.com/download/23HS22-2804S-HG50_Torque_Curve.pdf) Slower speeds provide more torque, so if it is struggling to lift use a slower speed. If you are working on the steppers at a low level, the speed is adjusted by adjusting the step delay (higher delays result in slower speeds).
+
+### Rosserial Errors
+**Error opening serial: [Errno 16] could not open port /dev/ttyACM0: [Errno 16] Device or resource busy: '/dev/ttyACM0'**
+
+The Jetson is setting up the Arduino, just wait a bit.
+
+**Unable to sync with device; possible link problem or link software version mismatch such as hydro rosserial_python with groovy Arduino**
+
+I believe this has something to do with a subscriber or publisher buffer size. I have not figured out the exact cause, but I have found shutting down the roscore node and starting it again may fix the issue.
